@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudentSphere | Premium Student Dashboard</title>
+<title>StudentSphere | Premium Student Dashboard</title>
+<link rel="icon" type="image/png" href="images/logo.png">
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!--==============================
+            Animated Background
+    ===============================-->
+
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+
+    <!--==============================
+            Navbar
+    ===============================-->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <h2>StudentSphere</h2>
+
+        </div>
+
+        <div class="nav-right">
+
+            <button id="themeToggle">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <img src="images/jiya.png" alt="Profile">
+
+        </div>
+
+    </nav>
+
+    <!--==============================
+            Hero Section
+    ===============================-->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <h4>Welcome Back 👋</h4>
+
+            <h1>Jiya Patel</h1>
+
+            <h3>B.Tech CSE (Cyber Security)</h3>
+
+            <p>
+
+                Silver Oak University
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="primary-btn">
+
+                    View Profile
+
+                </button>
+
+                <a href="#student-id" class="secondary-btn">
+
+                     Student ID
+
+                 </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <img src="images/jiya.png" alt="Student">
+
+        </div>
+
+    </section>
+
+    <!--==============================
+            Live Date Time
+    ===============================-->
+
+    <section class="live">
+
+        <div class="glass-box">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <span id="date"></span>
+
+        </div>
+
+        <div class="glass-box">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <span id="time"></span>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+            Dashboard Cards
+    ===============================-->
+
+    <section class="dashboard">
+
+        <div class="card">
+
+           <i class="fa-solid fa-chart-line"></i>
+
+            <h2>1st</h2>
+
+            <p>Semester</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-user-check"></i>
+
+            <h2>5</h2>
+
+            <p>Skills</p>
+        </div>
+
+        <div class="card">
+
+           <i class="fa-solid fa-folder-open"></i>
+
+            <h2>01</h2>
+
+            <p>Projects</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-rocket"></i>
+
+            <h2>Active</h2>
+
+            <p>Learning</p>
+
+        </div>
+
+    </section>
+
+        <!--==============================
+        Digital Student ID
+===============================-->
+
+<section id="student-id" class="student-id-section"></section>
+
+    <h2 class="section-title">
+        Digital Student ID
+    </h2>
+
+    <div class="student-id glass">
+
+        <!-- Left -->
+
+        <div class="id-left">
+
+            <img src="images/jiya.png" alt="Jiya Patel" class="student-photo">
+
+        </div>
+
+        <!-- Center -->
+
+        <div class="id-center">
+
+            <div class="university-info">
+
+                <h2>Silver Oak University</h2>
+
+                <h4>B.Tech CSE (Cyber Security)</h4>
+
+            </div>
+
+            <div class="student-details">
+
+                <h3>Jiya Patel</h3>
+
+                <p>
+                    <i class="fa-solid fa-id-card"></i>
+                    <strong>Student ID :</strong>
+                    SOU-CSE-2026-001
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <strong>Department :</strong>
+                    CSE (Cyber Security)
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <strong>Semester :</strong>
+                    1st Semester
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-circle-check"></i>
+                    <strong>Status :</strong>
+                    Active Student
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Right -->
+
+        <div class="id-right">
+
+            <div id="qrcode" class="qr"></div>
+
+            <p class="scan-text">
+                Scan to View Portfolio
+            </p>
+
+            <button id="printID" class="primary-btn">
+
+                <i class="fa-solid fa-print"></i>
+
+                Print ID
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!--==============================
+            Skills
+    ===============================-->
+
+    <section class="skills-section">
+
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card glass">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML</h3>
+        </div>
+
+        <div class="skill-card glass">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS</h3>
+        </div>
+
+        <div class="skill-card glass">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card glass">
+            <i class="fa-brands fa-python"></i>
+            <h3>Python</h3>
+        </div>
+
+        <div class="skill-card glass">
+            <i class="fa-brands fa-git-alt"></i>
+            <h3>Git</h3>
+        </div>
+
+    </div>
+
+</section>
+
+       
+    <!--==============================
+            Projects
+    ===============================-->
+
+    <section class="projects-section">
+
+    <h2 class="section-title">
+        My Project
+    </h2>
+
+    <div class="project-grid">
+
+        <div class="project-card glass">
+
+            <i class="fa-solid fa-laptop-code"></i>
+
+            <h3>StudentSphere</h3>
+
+            <p>
+                Premium Student Dashboard built using HTML, CSS and JavaScript.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+    <!--==============================
+            Social Links
+    ===============================-->
+
+    <section class="social-section">
+
+        <h2 class="section-title">
+
+            Connect With Me
+
+        </h2>
+
+        <div class="social-grid">
+
+            <a href="https://github.com/jiyapatel-code" target="_blank" class="social-card glass">
+
+                <i class="fa-brands fa-github"></i>
+
+                <span>GitHub</span>
+
+            </a>
+
+            <a href="https://www.linkedin.com/in/jiyapatelcode" target="_blank" class="social-card glass">
+
+                <i class="fa-brands fa-linkedin"></i>
+
+                <span>LinkedIn</span>
+
+            </a>
+
+            <a href="mailto:jiya29patel@gmail.com" class="social-card glass">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <span>Email</span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!--==============================
+            Footer
+    ===============================-->
+
+    <footer>
+
+        <h3>StudentSphere</h3>
+
+        <p>
+
+            Designed & Developed by <strong>Jiya Patel</strong>
+
+        </p>
+
+        <p>
+
+            © 2026 All Rights Reserved
+
+        </p>
+
+    </footer>
+
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
